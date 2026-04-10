@@ -1,0 +1,2 @@
+# discordToHackforPlay
+discordからHackforPlayに情報を送る
